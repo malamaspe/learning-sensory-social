@@ -3,28 +3,6 @@
  "timezone": "Europe/Athens",
  "items": [
   {
-   "id": "LS-2026-11-27-post",
-   "account": "LS",
-   "type": "CAROUSEL",
-   "publish_at": "2026-11-27T22:00:00+02:00",
-   "images": [
-    "https://raw.githubusercontent.com/malamaspe/learning-sensory-social/main/media/2026-11/LS/2026-11-27_post_01.jpg",
-    "https://raw.githubusercontent.com/malamaspe/learning-sensory-social/main/media/2026-11/LS/2026-11-27_post_02.jpg",
-    "https://raw.githubusercontent.com/malamaspe/learning-sensory-social/main/media/2026-11/LS/2026-11-27_post_03.jpg",
-    "https://raw.githubusercontent.com/malamaspe/learning-sensory-social/main/media/2026-11/LS/2026-11-27_post_04.jpg"
-   ],
-   "caption": "Ομάδες κοινωνικών δεξιοτήτων 🤝\n\nΣτην ομάδα τα παιδιά εξασκούνται να περιμένουν τη σειρά τους, να κάνουν κουβέντα, να μοιράζονται, να καταλαβαίνουν τα συναισθήματα και να λύνουν μικρές διαφωνίες. Όλα μέσα από το παιχνίδι, με την καθοδήγηση θεραπευτή.\n\n📞 Ραντεβού αξιολόγησης: 2310 698 793 · 690 737 7841\n📍 Ωραιόκαστρο\n\n#Ωραιόκαστρο #κοινωνικέςδεξιότητες #LearningAndSensory #ψυχολογικήυποστήριξη"
-  },
-  {
-   "id": "LS-2026-11-28-story",
-   "account": "LS",
-   "type": "STORY",
-   "publish_at": "2026-11-28T10:00:00+02:00",
-   "images": [
-    "https://raw.githubusercontent.com/malamaspe/learning-sensory-social/main/media/2026-11/LS/2026-11-28_story_01.jpg"
-   ]
-  },
-  {
    "id": "LS-2026-11-29-story",
    "account": "LS",
    "type": "STORY",
