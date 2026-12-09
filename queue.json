@@ -3,15 +3,6 @@
  "timezone": "Europe/Athens",
  "items": [
   {
-   "id": "LS-2026-12-06-story",
-   "account": "LS",
-   "type": "STORY",
-   "publish_at": "2026-12-06T10:00:00+02:00",
-   "images": [
-    "https://raw.githubusercontent.com/malamaspe/learning-sensory-social/main/media/2026-12/LS/2026-12-06_story_01.jpg"
-   ]
-  },
-  {
    "id": "LS-2026-12-06-post",
    "account": "LS",
    "type": "IMAGE",
