@@ -3,29 +3,6 @@
  "timezone": "Europe/Athens",
  "items": [
   {
-   "id": "LS-2026-12-28-post",
-   "account": "LS",
-   "type": "CAROUSEL",
-   "publish_at": "2026-12-28T22:00:00+02:00",
-   "images": [
-    "https://raw.githubusercontent.com/malamaspe/learning-sensory-social/main/media/2026-12/LS/2026-12-28_post_01.jpg",
-    "https://raw.githubusercontent.com/malamaspe/learning-sensory-social/main/media/2026-12/LS/2026-12-28_post_02.jpg",
-    "https://raw.githubusercontent.com/malamaspe/learning-sensory-social/main/media/2026-12/LS/2026-12-28_post_03.jpg",
-    "https://raw.githubusercontent.com/malamaspe/learning-sensory-social/main/media/2026-12/LS/2026-12-28_post_04.jpg",
-    "https://raw.githubusercontent.com/malamaspe/learning-sensory-social/main/media/2026-12/LS/2026-12-28_post_05.jpg"
-   ],
-   "caption": "Πώς ξεκινάμε; Με μια αξιολόγηση! 📝\n\n1. Μας τηλεφωνείτε και μας λέτε λίγα λόγια για το παιδί σας.\n2. Κλείνουμε ραντεβού και γνωριζόμαστε μέσα από το παιχνίδι.\n3. Σας εξηγούμε τι είδαμε και συζητάμε μαζί τα επόμενα βήματα.\n\n📞 Ραντεβού αξιολόγησης: 2310 698 793 · 690 737 7841\n📍 Ωραιόκαστρο\n\n#Ωραιόκαστρο #LearningAndSensory #αξιολόγηση #λογοθεραπεία #εργοθεραπεία"
-  },
-  {
-   "id": "LS-2026-12-29-story",
-   "account": "LS",
-   "type": "STORY",
-   "publish_at": "2026-12-29T10:00:00+02:00",
-   "images": [
-    "https://raw.githubusercontent.com/malamaspe/learning-sensory-social/main/media/2026-12/LS/2026-12-29_story_01.jpg"
-   ]
-  },
-  {
    "id": "LS-2026-12-30-story",
    "account": "LS",
    "type": "STORY",
